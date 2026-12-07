@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Management · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminDeliveries" data-root="../" data-title="Deliveries">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <div class="page-intro"><div class="day-picker"><button class="btn btn-icon btn-light" id="d-prev" aria-label="Previous day"><i class="fa-solid fa-chevron-left"></i></button><label for="d-date" class="sr-only">Delivery date</label><input type="date" id="d-date" class="form-control"><button class="btn btn-icon btn-light" id="d-next" aria-label="Next day"><i class="fa-solid fa-chevron-right"></i></button></div>
+          <div class="flex gap-8 wrap"><button class="btn btn-light" id="d-export"><i class="fa-solid fa-file-export"></i>Export run sheet</button><button class="btn btn-primary" id="d-auto"><i class="fa-solid fa-wand-magic-sparkles"></i>Auto-assign by zone</button></div></div>
+        <section class="stats-grid" id="d-stats"></section>
+        <section class="card mb-24"><div class="card-head"><h3>Delivery staff</h3><span class="small muted">Progress for selected date</span></div><div class="card-body"><div class="staff-grid" id="d-staff"></div></div></section>
+        <section class="card">
+          <div class="card-head"><h3>Daily deliveries</h3></div>
+          <div class="filter-bar">
+            <label for="d-person" class="sr-only">Delivery person</label><select id="d-person" class="form-control"></select>
+            <label for="d-status" class="sr-only">Status</label><select id="d-status" class="form-control"></select>
+          </div>
+          <div class="table-wrap"><table class="table"><thead><tr><th>Type</th><th>Customer &amp; address</th><th>Items</th><th>Slot</th><th>Delivery person</th><th>Status</th></tr></thead><tbody id="d-rows"></tbody></table></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

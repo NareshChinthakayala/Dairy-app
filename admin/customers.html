@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Management · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminCustomers" data-root="../" data-title="Customers">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <section class="stats-grid" id="c-stats"></section>
+        <section class="card">
+          <div class="filter-bar"><div class="input-icon"><i class="fa-solid fa-magnifying-glass"></i><label for="c-search" class="sr-only">Name, email, mobile or area</label><input id="c-search" type="search" class="form-control" placeholder="Name, email, mobile or area"></div>
+            <label for="c-sort" class="sr-only">Sort</label><select id="c-sort" class="form-control"><option value="recent">Newest first</option><option value="spent">Highest spend</option><option value="orders">Most orders</option><option value="name">Name A–Z</option></select>
+            <div class="fb-right"><button class="btn btn-light" id="c-export"><i class="fa-solid fa-file-export"></i>Export CSV</button></div>
+          </div>
+          <div class="table-wrap"><table class="table"><thead><tr><th>Customer</th><th>Mobile</th><th>Area</th><th>Joined</th><th class="num">Orders</th><th class="num">Total spent</th><th>Subscriptions</th><th class="actions">Details</th></tr></thead><tbody id="c-rows"></tbody></table></div>
+          <div class="table-foot" id="c-pager"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

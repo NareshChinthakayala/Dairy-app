@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#f3fbf5"/><stop offset="1" stop-color="#d9f2e1"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f3f7fa"/><stop offset="1" stop-color="#dde7ee"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/><circle cx="330" cy="70" r="70" fill="#fff" opacity=".55"/><circle cx="60" cy="330" r="46" fill="#fff" opacity=".45"/><path d="M40 90c30-30 70-20 80 10-34 10-62 6-80-10z" fill="#86d19c" opacity=".55"/><path d="M352 300c-28 8-40 34-30 56 26-6 38-30 30-56z" fill="#86d19c" opacity=".5"/><ellipse cx="200" cy="346" rx="120" ry="14" fill="#0b3d1f" opacity=".09"/>
+<path d="M168 96h64v22c0 16 14 30 26 44 18 22 24 40 24 66v104c0 20-14 32-34 32h-96c-20 0-34-12-34-32V228c0-26 6-44 24-66 12-14 26-28 26-44z" fill="url(#glass)" stroke="#cbd9e2" stroke-width="3"/>
+<path d="M146 214c0-14 6-30 18-44h72c12 14 18 30 18 44v120c0 12-8 20-20 20h-68c-12 0-20-8-20-20z" fill="#ffffff"/>
+<rect x="160" y="64" width="80" height="36" rx="9" fill="#16a34a"/>
+<rect x="160" y="88" width="80" height="12" rx="4" fill="#000" opacity=".12"/>
+<rect x="132" y="228" width="136" height="88" rx="14" fill="#16a34a"/>
+<g transform="translate(186 242) scale(0.9)" opacity=".95"><path d="M0 0c22-2 36 12 36 30-22 4-42-8-36-30z" fill="#fff"/><path d="M4 4c10 8 18 16 26 24" stroke="#000" stroke-opacity=".15" stroke-width="2" fill="none"/></g>
+<rect x="160" y="288" width="80" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+<rect x="176" y="300" width="48" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+<rect x="144" y="150" width="9" height="160" rx="4.5" fill="#fff" opacity=".9"/></svg>

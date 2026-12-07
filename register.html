@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Dhenu Fresh</title>
+  <meta name="description" content="Register for a Dhenu Fresh account.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="register" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <section class="auth-wrap">
+      <div class="auth-card">
+        <aside class="auth-aside">
+          <a href="index.html" class="logo light"><span class="logo-mark"><i class="fa-solid fa-cow"></i></span><span>Dhenu<b>Fresh</b></span></a>
+          <div class="aa-copy"><h2>Join 25,000+ families</h2><p>Create your free account and get 10% off your first order with code FRESH10.</p>
+            <ul class="aa-list"><li><i class="fa-solid fa-circle-check"></i>Delivery before 7 AM, every day</li><li><i class="fa-solid fa-circle-check"></i>Pause or change your milk plan anytime</li><li><i class="fa-solid fa-circle-check"></i>Track orders &amp; monthly bills in one place</li></ul></div>
+          <img src="assets/images/hero-dairy.svg" alt="" class="aa-img">
+        </aside>
+        <div class="auth-form">
+          <h1>Create your account</h1>
+          <p class="muted">Already have an account? <a id="to-login" href="login.html" class="fw-700">Login</a></p>
+          <form id="register-form" novalidate>
+            <div class="form-group"><label for="name">Full name</label><div class="input-icon"><i class="fa-regular fa-user"></i><input id="name" name="name" class="form-control" autocomplete="name" placeholder="e.g. Priya Sharma"></div></div>
+            <div class="form-row">
+              <div class="form-group"><label for="email">Email</label><div class="input-icon"><i class="fa-regular fa-envelope"></i><input id="email" name="email" type="email" class="form-control" autocomplete="email" placeholder="you@example.com"></div></div>
+              <div class="form-group"><label for="mobile">Mobile number</label><div class="input-icon prefix"><span class="pfx">+91</span><input id="mobile" name="mobile" class="form-control" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210"></div></div>
+            </div>
+            <div class="form-group"><label for="password">Password</label><div class="input-icon"><i class="fa-solid fa-lock"></i><input id="password" name="password" type="password" class="form-control" autocomplete="new-password" placeholder="At least 8 characters"><button type="button" class="toggle-pass" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div>
+              <div class="pw-meter" id="pw-meter" data-score="0"><div class="bars"><span></span><span></span><span></span><span></span></div><span class="pw-label">Use 8+ characters with letters &amp; numbers</span></div></div>
+            <div class="form-group"><label for="confirm">Confirm password</label><div class="input-icon"><i class="fa-solid fa-lock"></i><input id="confirm" name="confirm" type="password" class="form-control" autocomplete="new-password" placeholder="Re-enter password"><button type="button" class="toggle-pass" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+            <div class="form-group"><label class="check"><input type="checkbox" name="terms">I agree to the Terms of Service and Privacy Policy</label></div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Register<i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

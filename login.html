@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Dhenu Fresh</title>
+  <meta name="description" content="Log in to your Dhenu Fresh account.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="login" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <section class="auth-wrap">
+      <div class="auth-card">
+        <aside class="auth-aside">
+          <a href="index.html" class="logo light"><span class="logo-mark"><i class="fa-solid fa-cow"></i></span><span>Dhenu<b>Fresh</b></span></a>
+          <div class="aa-copy"><h2>Welcome back!</h2><p>Log in to manage your orders, subscriptions and saved addresses.</p>
+            <ul class="aa-list"><li><i class="fa-solid fa-circle-check"></i>Delivery before 7 AM, every day</li><li><i class="fa-solid fa-circle-check"></i>Pause or change your milk plan anytime</li><li><i class="fa-solid fa-circle-check"></i>Track orders &amp; monthly bills in one place</li></ul></div>
+          <img src="assets/images/hero-dairy.svg" alt="" class="aa-img">
+        </aside>
+        <div class="auth-form">
+          <h1>Login to your account</h1>
+          <p class="muted">New to Dhenu Fresh? <a id="to-register" href="register.html" class="fw-700">Create an account</a></p>
+          <div class="alert alert-info hidden mb-16" id="login-note"><i class="fa-solid fa-lock"></i><span>Please log in to continue to the page you requested.</span></div>
+          <div class="demo-box"><div><strong>Demo account</strong><span>priya.sharma@example.com · demo123</span></div><button type="button" class="btn btn-xs btn-outline" id="demo-fill">Use demo</button></div>
+          <form id="login-form" novalidate>
+            <div class="form-group"><label for="identifier">Email or mobile number</label><div class="input-icon"><i class="fa-regular fa-user"></i><input id="identifier" name="identifier" class="form-control" autocomplete="username" placeholder="you@example.com or 98765 43210"></div></div>
+            <div class="form-group"><label for="password">Password</label><div class="input-icon"><i class="fa-solid fa-lock"></i><input id="password" name="password" type="password" class="form-control" autocomplete="current-password" placeholder="Enter your password"><button type="button" class="toggle-pass" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+            <div class="flex justify-between items-center mb-24 wrap gap-8"><label class="check"><input type="checkbox" name="remember" checked>Remember me</label><a href="#" id="forgot-link" class="small fw-700">Forgot password?</a></div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Login<i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+          <div class="or"><span>or continue with</span></div>
+          <div class="grid grid-2" style="gap:12px"><button class="btn btn-light" type="button" onclick="DF.toast('Coming soon','Social login is not available in this demo.','info')"><i class="fa-brands fa-google"></i>Google</button><button class="btn btn-light" type="button" onclick="DF.toast('OTP sent','A demo OTP 123456 was sent to your mobile.','info')"><i class="fa-solid fa-mobile-screen"></i>Login with OTP</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

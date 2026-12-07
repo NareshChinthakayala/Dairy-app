@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | Dhenu Fresh</title>
+  <meta name="description" content="My Orders – Dhenu Fresh account">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="myOrders" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">My Orders</span></nav>
+      <div class="account-layout">
+        <aside class="account-side card" id="account-nav" aria-label="Account menu"></aside>
+        <div class="account-main">
+          <div class="page-head flex justify-between items-center wrap gap-12"><div><h1>My Orders</h1><p id="orders-stat"></p></div><a href="products.html" class="btn btn-primary"><i class="fa-solid fa-plus"></i>New order</a></div>
+          <div class="card mb-16"><div class="orders-bar"><div class="tabs" data-tabs="orders" role="tablist"><button class="tab active" data-tab="all">All<span class="count">0</span></button><button class="tab" data-tab="active">Active<span class="count">0</span></button><button class="tab" data-tab="delivered">Delivered<span class="count">0</span></button><button class="tab" data-tab="cancelled">Cancelled<span class="count">0</span></button></div>
+            <div class="input-icon orders-search"><i class="fa-solid fa-magnifying-glass"></i><label for="orders-search" class="sr-only">Search orders</label><input id="orders-search" class="form-control" type="search" placeholder="Search by order ID or product"></div></div></div>
+          <div id="orders-list" class="orders-list"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminDashboard" data-root="../" data-title="Dashboard">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <div class="page-intro"><div><h2>Good morning, Amit 👋</h2><p>Here's what's happening at Dhenu Fresh today.</p></div><div class="flex gap-8 wrap"><a href="deliveries.html" class="btn btn-light"><i class="fa-solid fa-truck-fast"></i>Today's deliveries</a><a href="products.html" class="btn btn-primary"><i class="fa-solid fa-plus"></i>Add product</a></div></div>
+        <section class="stats-grid" id="stats" aria-label="Key metrics"></section>
+        <div class="dash-grid">
+          <section class="card chart-card"><div class="card-head"><div><h3>Sales overview</h3><div class="chart-total" id="sales-total"></div></div><div class="seg" id="sales-range" role="group" aria-label="Range"><button data-range="7">7D</button><button class="active" data-range="14">14D</button><button data-range="30">30D</button></div></div><div class="card-body"><div class="chart" id="sales-chart"></div></div></section>
+          <section class="card"><div class="card-head"><h3>Subscriptions</h3><a href="subscriptions.html" class="small fw-700">Manage</a></div><div class="card-body"><div id="sub-donut" class="chart"></div></div></section>
+        </div>
+        <div class="dash-grid">
+          <section class="card"><div class="card-head"><h3>Recent orders</h3><a href="orders.html" class="btn btn-sm btn-light">View all<i class="fa-solid fa-arrow-right"></i></a></div>
+            <div class="table-wrap"><table class="table"><thead><tr><th>Order</th><th>Customer</th><th>Date</th><th class="num">Amount</th><th>Status</th></tr></thead><tbody id="recent-orders"></tbody></table></div></section>
+          <div class="stack">
+            <section class="card"><div class="card-head"><h3>Top products</h3><a href="reports.html" class="small fw-700">Report</a></div><div class="card-body"><ul class="top-list" id="top-products"></ul></div></section>
+            <section class="card"><div class="card-head"><h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--accent)"></i> Low stock</h3><a href="products.html" class="small fw-700">Restock</a></div><div class="card-body"><ul class="low-list" id="low-stock"></ul></div></section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

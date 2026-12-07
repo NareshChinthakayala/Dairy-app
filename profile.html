@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | Dhenu Fresh</title>
+  <meta name="description" content="My Profile – Dhenu Fresh account">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="profile" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">My Profile</span></nav>
+      <div class="account-layout">
+        <aside class="account-side card" id="account-nav" aria-label="Account menu"></aside>
+        <div class="account-main">
+          <div class="page-head"><h1>My Profile</h1><p>Your personal information and saved addresses.</p></div>
+          <div class="stat-row" id="profile-stats"></div>
+          <section class="card mb-24">
+            <div class="card-head"><h3>Personal information</h3><button class="btn btn-sm btn-outline" id="edit-profile"><i class="fa-regular fa-pen-to-square"></i>Edit profile</button></div>
+            <div class="card-body">
+              <div id="profile-info"></div>
+              <form id="profile-form" class="hidden" novalidate>
+                <div class="form-row"><div class="form-group"><label for="p-name">Full name</label><input id="p-name" name="name" class="form-control"></div><div class="form-group"><label for="p-dob">Date of birth</label><input id="p-dob" name="dob" type="date" class="form-control"></div></div>
+                <div class="form-row"><div class="form-group"><label for="p-email">Email</label><input id="p-email" name="email" type="email" class="form-control"></div><div class="form-group"><label for="p-mobile">Mobile number</label><input id="p-mobile" name="mobile" class="form-control" inputmode="numeric" maxlength="10"></div></div>
+                <div class="flex gap-8"><button class="btn btn-primary" type="submit"><i class="fa-solid fa-check"></i>Save changes</button><button class="btn btn-light" type="button" id="cancel-edit">Cancel</button></div>
+              </form>
+            </div>
+          </section>
+          <section class="card mb-24"><div class="card-head"><h3>Saved addresses</h3></div><div class="card-body"><div class="address-grid" id="address-grid"></div></div></section>
+          <div class="grid grid-2">
+            <section class="card"><div class="card-head"><h3>Change password</h3></div><div class="card-body">
+              <form id="password-form" novalidate>
+                <div class="form-group"><label for="pw-cur">Current password</label><div class="input-icon"><i class="fa-solid fa-lock"></i><input id="pw-cur" name="current" type="password" class="form-control" autocomplete="current-password"><button type="button" class="toggle-pass" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+                <div class="form-group"><label for="pw-new">New password</label><div class="input-icon"><i class="fa-solid fa-key"></i><input id="pw-new" name="next" type="password" class="form-control" autocomplete="new-password"></div></div>
+                <div class="form-group"><label for="pw-con">Confirm new password</label><div class="input-icon"><i class="fa-solid fa-key"></i><input id="pw-con" name="confirm" type="password" class="form-control" autocomplete="new-password"></div></div>
+                <button class="btn btn-primary" type="submit">Update password</button>
+              </form></div></section>
+            <section class="card"><div class="card-head"><h3>Notifications</h3></div><div class="card-body">
+              <label class="switch-row"><span><strong>SMS updates</strong><small>Order &amp; delivery alerts</small></span><input type="checkbox" class="switch" data-pref="sms"></label>
+              <label class="switch-row"><span><strong>Email</strong><small>Invoices &amp; monthly bills</small></span><input type="checkbox" class="switch" data-pref="email"></label>
+              <label class="switch-row"><span><strong>WhatsApp</strong><small>Offers &amp; new products</small></span><input type="checkbox" class="switch" data-pref="whatsapp"></label>
+            </div></section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

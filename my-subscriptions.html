@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Subscriptions | Dhenu Fresh</title>
+  <meta name="description" content="My Subscriptions – Dhenu Fresh account">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="mySubscriptions" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">My Subscriptions</span></nav>
+      <div class="account-layout">
+        <aside class="account-side card" id="account-nav" aria-label="Account menu"></aside>
+        <div class="account-main">
+          <div class="page-head flex justify-between items-center wrap gap-12"><div><h1>My Subscriptions</h1><p>Manage your daily milk deliveries.</p></div><a href="milk-subscription.html" class="btn btn-primary"><i class="fa-solid fa-plus"></i>New subscription</a></div>
+          <div class="stat-row" id="sub-overview"></div>
+          <div class="card mb-16"><div class="tabs" data-tabs="subs" role="tablist" style="padding:0 12px"><button class="tab active" data-tab="active">Active<span class="count">0</span></button><button class="tab" data-tab="paused">Paused<span class="count">0</span></button><button class="tab" data-tab="cancelled">Cancelled<span class="count">0</span></button></div></div>
+          <div id="sub-list" class="sub-list"></div>
+          <section class="card mt-24"><div class="card-head"><h3><i class="fa-solid fa-clock-rotate-left"></i> Subscription history</h3></div>
+            <div class="table-wrap"><table class="table"><thead><tr><th>Date</th><th>Subscription</th><th>Milk</th><th>Action</th><th>Details</th></tr></thead><tbody id="sub-history"></tbody></table></div></section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/subscription.js"></script>
+</body>
+</html>

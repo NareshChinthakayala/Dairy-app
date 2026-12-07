@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Dhenu Fresh</title>
+  <meta name="description" content="Product details, price and reviews.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="productDetails" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><a href="products.html">Shop</a><i class="fa-solid fa-chevron-right sep"></i><a href="products.html" id="crumb-cat">Category</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page" id="crumb-name">Product</span></nav>
+      <div id="pd-root" class="pd-root"></div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">You may also like</span><h2>Related products</h2></div><a href="products.html" class="btn btn-light">View all<i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="product-grid" id="related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

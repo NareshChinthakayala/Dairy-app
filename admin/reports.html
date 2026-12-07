@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminReports" data-root="../" data-title="Reports">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <div class="page-intro"><div><h2>Sales &amp; subscription reports</h2><p>Figures for the last 30 days and 12 months. Export any report as CSV.</p></div><button class="btn btn-light" id="print-report"><i class="fa-solid fa-print"></i>Print</button></div>
+        <section class="stats-grid" id="r-stats"></section>
+        <section class="card mb-24" id="daily"><div class="card-head"><div><h3>Daily sales</h3><span class="small muted">Last 30 days · today highlighted</span></div><button class="btn btn-sm btn-light" data-export="daily"><i class="fa-solid fa-download"></i>CSV</button></div><div class="card-body"><div class="chart" id="daily-chart"></div></div></section>
+        <section class="card mb-24" id="monthly"><div class="card-head"><div><h3>Monthly sales</h3><span class="small muted">Total vs subscription revenue, last 12 months</span></div><button class="btn btn-sm btn-light" data-export="monthly"><i class="fa-solid fa-download"></i>CSV</button></div><div class="card-body"><div class="chart" id="monthly-chart"></div></div></section>
+        <div class="dash-grid">
+          <section class="card" id="products"><div class="card-head"><div><h3>Product-wise sales</h3><span class="small muted">Last 30 days</span></div><button class="btn btn-sm btn-light" data-export="products"><i class="fa-solid fa-download"></i>CSV</button></div>
+            <div class="table-wrap scroll-y"><table class="table"><thead><tr><th>#</th><th>Product</th><th class="num">Units</th><th class="num">Revenue</th><th>Share</th></tr></thead><tbody id="product-rows"></tbody></table></div></section>
+          <section class="card"><div class="card-head"><h3>Units by category</h3></div><div class="card-body"><div class="chart" id="cat-donut"></div></div></section>
+        </div>
+        <section class="card" id="subscriptions"><div class="card-head"><div><h3>Subscription report</h3><span class="small muted">By milk type and frequency</span></div><button class="btn btn-sm btn-light" data-export="subs"><i class="fa-solid fa-download"></i>CSV</button></div>
+          <div class="card-body sub-report-grid"><div class="chart" id="sub-chart"></div>
+            <div class="table-wrap"><table class="table"><thead><tr><th>Frequency</th><th class="num">Active</th><th class="num">Monthly revenue</th><th class="num">Discount</th></tr></thead><tbody id="sub-report"></tbody></table></div></div></section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

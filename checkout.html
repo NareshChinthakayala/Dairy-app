@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Dhenu Fresh</title>
+  <meta name="description" content="Complete your Dhenu Fresh order.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="checkout" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><a href="cart.html">Cart</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">Checkout</span></nav>
+      <div class="steps" aria-label="Checkout progress"><span class="step done"><b><i class="fa-solid fa-check"></i></b>Cart</span><span class="step-line done"></span><span class="step active"><b>2</b>Checkout</span><span class="step-line"></span><span class="step"><b>3</b>Confirmation</span></div>
+      <h1 class="page-title">Checkout</h1>
+      <div class="cart-layout">
+        <form id="checkout-form" class="checkout-main" novalidate>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">1</span>Delivery address</h3></div><div class="card-body"><div class="option-grid addr-grid" id="address-list"></div></div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">2</span>Delivery date &amp; time slot</h3></div><div class="card-body">
+            <span class="label">Choose a date</span><div class="date-row" id="date-list"></div>
+            <span class="label mt-24">Choose a time slot</span><div class="option-grid" id="slot-list"></div>
+            <div class="form-group mt-16 mb-0"><label for="notes">Delivery instructions <span class="label-hint">(optional)</span></label><input id="notes" name="notes" class="form-control" placeholder="e.g. Leave at the door, ring the bell twice"></div>
+          </div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">3</span>Payment method</h3></div><div class="card-body">
+            <div class="option-grid pay-grid">
+              <label class="option-card"><input type="radio" name="payment" value="UPI" checked><span class="oc-body"><span class="oc-title"><i class="fa-solid fa-mobile-screen-button"></i>UPI</span><span class="oc-sub">GPay, PhonePe, Paytm</span></span><span class="oc-check"><i class="fa-solid fa-check"></i></span></label>
+              <label class="option-card"><input type="radio" name="payment" value="Card"><span class="oc-body"><span class="oc-title"><i class="fa-regular fa-credit-card"></i>Card</span><span class="oc-sub">Credit / Debit card</span></span><span class="oc-check"><i class="fa-solid fa-check"></i></span></label>
+              <label class="option-card"><input type="radio" name="payment" value="Net Banking"><span class="oc-body"><span class="oc-title"><i class="fa-solid fa-building-columns"></i>Net Banking</span><span class="oc-sub">All major banks</span></span><span class="oc-check"><i class="fa-solid fa-check"></i></span></label>
+              <label class="option-card"><input type="radio" name="payment" value="Cash on Delivery"><span class="oc-body"><span class="oc-title"><i class="fa-solid fa-money-bill-wave"></i>Cash on Delivery</span><span class="oc-sub">Pay at your door</span></span><span class="oc-check"><i class="fa-solid fa-check"></i></span></label>
+            </div>
+            <div class="pay-panel" data-pay-panel="UPI"><div class="form-group mb-0"><label for="upiId">UPI ID</label><div class="input-icon"><i class="fa-solid fa-at"></i><input id="upiId" name="upiId" class="form-control" placeholder="yourname@okaxis"></div></div></div>
+            <div class="pay-panel hidden" data-pay-panel="Card">
+              <div class="form-group"><label for="cardNumber">Card number</label><div class="input-icon"><i class="fa-regular fa-credit-card"></i><input id="cardNumber" name="cardNumber" class="form-control" inputmode="numeric" placeholder="1234 5678 9012 3456" autocomplete="cc-number"></div></div>
+              <div class="form-row-3"><div class="form-group"><label for="cardName">Name on card</label><input id="cardName" name="cardName" class="form-control" autocomplete="cc-name"></div><div class="form-group"><label for="cardExpiry">Expiry</label><input id="cardExpiry" name="cardExpiry" class="form-control" placeholder="MM/YY" inputmode="numeric" autocomplete="cc-exp"></div><div class="form-group"><label for="cardCvv">CVV</label><input id="cardCvv" name="cardCvv" type="password" class="form-control" maxlength="3" inputmode="numeric" autocomplete="cc-csc"></div></div>
+            </div>
+            <div class="pay-panel hidden" data-pay-panel="Net Banking"><div class="form-group mb-0"><label for="bank">Select bank</label><select id="bank" name="bank" class="form-control"><option value="">Choose your bank</option><option>State Bank of India</option><option>HDFC Bank</option><option>ICICI Bank</option><option>Axis Bank</option><option>Kotak Mahindra Bank</option><option>Bank of Maharashtra</option></select></div></div>
+            <div class="pay-panel hidden" data-pay-panel="Cash on Delivery"><div class="alert alert-warning mb-0"><i class="fa-solid fa-circle-info"></i><span>Please keep exact change ready. UPI is also accepted at the door.</span></div></div>
+          </div></section>
+        </form>
+        <aside class="card summary-card" id="checkout-summary"></aside>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

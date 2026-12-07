@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | Dhenu Fresh</title>
+  <meta name="description" content="Your Dhenu Fresh shopping cart.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="cart" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><a href="products.html">Shop</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">Cart</span></nav>
+      <div class="steps" aria-label="Checkout progress"><span class="step active"><b>1</b>Cart</span><span class="step-line"></span><span class="step"><b>2</b>Checkout</span><span class="step-line"></span><span class="step"><b>3</b>Confirmation</span></div>
+      <h1 class="page-title" id="cart-heading">Shopping Cart</h1>
+      <div class="cart-layout" id="cart-layout">
+        <section class="card cart-list-card">
+          <div class="card-head"><h3>Items in your cart</h3><button class="link-btn danger small" data-clear-cart><i class="fa-regular fa-trash-can"></i> Clear cart</button></div>
+          <div id="cart-items"></div>
+          <div class="card-foot"><a href="products.html" class="btn btn-ghost"><i class="fa-solid fa-arrow-left"></i>Continue shopping</a></div>
+        </section>
+        <aside class="card summary-card" id="cart-summary"></aside>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Don't forget</span><h2>Popular add-ons</h2></div></div>
+        <div class="product-grid" id="cart-suggest"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription Management · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminSubscriptions" data-root="../" data-title="Subscriptions">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <section class="stats-grid stats-5" id="s-stats"></section>
+        <section class="card">
+          <div class="tabs" data-tabs="admin-subs" role="tablist" style="padding:0 16px"><button class="tab active" data-tab="active">Active<span class="count">0</span></button><button class="tab" data-tab="paused">Paused<span class="count">0</span></button><button class="tab" data-tab="cancelled">Cancelled<span class="count">0</span></button></div>
+          <div class="filter-bar"><div class="input-icon"><i class="fa-solid fa-magnifying-glass"></i><label for="s-search" class="sr-only">Subscription ID, customer or area</label><input id="s-search" type="search" class="form-control" placeholder="Subscription ID, customer or area"></div>
+            <label for="s-milk" class="sr-only">Milk type</label><select id="s-milk" class="form-control"></select>
+            <div class="fb-right"><button class="btn btn-light" id="s-export"><i class="fa-solid fa-file-export"></i>Export CSV</button></div>
+          </div>
+          <div class="table-wrap"><table class="table"><thead><tr><th>ID</th><th>Customer</th><th>Milk type</th><th>Plan</th><th>Time</th><th>Start date</th><th class="num">Monthly</th><th>Last activity</th><th class="actions">Actions</th></tr></thead><tbody id="s-rows"></tbody></table></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

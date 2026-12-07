@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Dairy Products | Dhenu Fresh</title>
+  <meta name="description" content="Browse fresh milk, curd, butter, ghee, paneer, cheese and more.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="products" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page" id="crumb-current">Shop</span></nav>
+      <div class="list-head">
+        <div><h1 id="list-title">All Dairy Products</h1><p class="muted mb-0" id="result-count"></p></div>
+      </div>
+      <div class="list-layout">
+        <aside class="filters card" id="filters" aria-label="Product filters">
+          <div class="filters-head"><h2><i class="fa-solid fa-sliders"></i> Filters</h2><button class="link-btn small" data-clear-all>Clear all</button><button class="icon-btn filters-close" data-filters-close aria-label="Close filters"><i class="fa-solid fa-xmark"></i></button></div>
+          <div class="filter-block"><h3>Category</h3><div id="filter-cats"></div></div>
+          <div class="filter-block"><h3>Price</h3>
+            <label for="price-range" class="sr-only">Maximum price</label>
+            <input type="range" id="price-range" min="0" step="10" class="range">
+            <div class="flex justify-between xsmall muted"><span id="price-min-label">₹0</span><span>Up to <strong class="ink" id="price-range-val"></strong></span></div>
+          </div>
+          <div class="filter-block"><h3>Customer rating</h3>
+            <label class="filter-opt"><span class="check"><input type="radio" name="rating" value="4.5">4.5★ &amp; above</span></label>
+            <label class="filter-opt"><span class="check"><input type="radio" name="rating" value="4">4★ &amp; above</span></label>
+            <label class="filter-opt"><span class="check"><input type="radio" name="rating" value="0" checked>Any rating</span></label>
+          </div>
+          <div class="filter-block"><h3>Availability</h3><label class="filter-opt"><span class="check"><input type="checkbox" id="in-stock">In stock only</span></label></div>
+          <button class="btn btn-primary btn-block filters-apply" data-filters-close>Show results</button>
+        </aside>
+        <div class="list-main">
+          <div class="toolbar card">
+            <div class="input-icon tb-search"><i class="fa-solid fa-magnifying-glass"></i><label for="list-search" class="sr-only">Search products</label><input id="list-search" class="form-control" type="search" placeholder="Search in products…"></div>
+            <button class="btn btn-light filters-toggle" data-filters-open><i class="fa-solid fa-sliders"></i>Filters</button>
+            <div class="tb-sort"><label for="sort-select" class="small muted">Sort by</label><select id="sort-select" class="form-control">
+              <option value="popular">Popularity</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option><option value="rating">Customer rating</option><option value="discount">Biggest discount</option><option value="name">Name: A–Z</option></select></div>
+          </div>
+          <div class="active-filters" id="active-filters"></div>
+          <div class="product-grid list-grid" id="product-grid"></div>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-backdrop filters-backdrop" data-filters-close></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Management · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminOrders" data-root="../" data-title="Orders">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <div class="chip-row mb-16" id="o-chips" role="group" aria-label="Filter by status"></div>
+        <section class="card">
+          <div class="filter-bar"><div class="input-icon"><i class="fa-solid fa-magnifying-glass"></i><label for="o-search" class="sr-only">Order ID, customer or area</label><input id="o-search" type="search" class="form-control" placeholder="Order ID, customer or area"></div>
+            <label for="o-status" class="sr-only">Status</label><select id="o-status" class="form-control"></select>
+            <div class="date-range"><label for="o-from">From</label><input type="date" id="o-from" class="form-control"><label for="o-to">To</label><input type="date" id="o-to" class="form-control"></div>
+            <button class="btn btn-ghost" id="o-reset"><i class="fa-solid fa-rotate-left"></i>Reset</button>
+            <div class="fb-right"><span class="small muted" id="o-sum"></span><button class="btn btn-light" id="o-export"><i class="fa-solid fa-file-export"></i>Export CSV</button></div>
+          </div>
+          <div class="table-wrap"><table class="table"><thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Items</th><th class="num">Amount</th><th>Payment</th><th>Status</th><th class="actions">Details</th></tr></thead><tbody id="o-rows"></tbody></table></div>
+          <div class="table-foot" id="o-pager"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Milk Subscription | Dhenu Fresh</title>
+  <meta name="description" content="Subscribe to daily milk delivery – choose milk type, quantity and schedule.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/customer.css">
+</head>
+<body data-page="subscription" data-root="">
+  <header id="site-header"></header>
+
+  <main class="page-main" id="main">
+    <section class="sub-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a><i class="fa-solid fa-chevron-right sep"></i><span aria-current="page">Milk Subscription</span></nav>
+        <div class="sub-hero-inner"><div><span class="eyebrow"><i class="fa-solid fa-calendar-check"></i> Subscribe &amp; save up to 5%</span><h1>Build your milk plan</h1><p class="muted">Fresh milk delivered before 8:30 AM. No contracts – pause, resume or cancel anytime from My Subscriptions.</p></div>
+          <ul class="sub-perks"><li><i class="fa-solid fa-truck-fast"></i>Free delivery</li><li><i class="fa-solid fa-circle-pause"></i>Pause anytime</li><li><i class="fa-solid fa-file-invoice"></i>Monthly billing</li></ul></div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="cart-layout sub-layout">
+        <form id="sub-form" class="checkout-main" novalidate>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">1</span>Select milk type</h3></div><div class="card-body"><div class="option-grid milk-grid" id="milk-types"></div></div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">2</span>Quantity per delivery</h3></div><div class="card-body"><div class="option-grid qty-grid" id="qty-opts"></div></div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">3</span>Delivery frequency</h3></div><div class="card-body"><div class="option-grid freq-grid" id="freq-opts"></div></div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">4</span>Start date &amp; delivery time</h3></div><div class="card-body">
+            <div class="form-group" style="max-width:280px"><label for="startDate">Start date</label><input type="date" id="startDate" name="startDate" class="form-control"></div>
+            <span class="label">Delivery time</span><div class="option-grid" id="time-opts"></div>
+          </div></section>
+          <section class="card co-block"><div class="card-head"><h3><span class="co-num">5</span>Delivery address</h3></div><div class="card-body" id="sub-address"></div></section>
+        </form>
+        <aside class="card summary-card sub-summary">
+          <div class="card-head"><h3>Your plan</h3><span class="badge">Live price</span></div>
+          <div class="card-body">
+            <div class="sum-product"><img id="sum-img" src="assets/images/full-cream-milk-1.svg" alt=""><div><strong id="sum-name">—</strong><span id="sum-plan">—</span></div></div>
+            <div class="sum-big"><span>Subscription price</span><strong id="sum-per">₹0</strong><small>per delivery</small></div>
+            <div id="sum-rows"></div>
+            <button type="submit" form="sub-form" class="btn btn-primary btn-lg btn-block mt-16"><i class="fa-solid fa-calendar-check"></i>Subscribe</button>
+            <p class="secure-note"><i class="fa-solid fa-circle-info"></i>Billed monthly in arrears. Pay only for delivered days.</p>
+          </div>
+        </aside>
+      </div>
+      <section class="section faq">
+        <div class="section-head"><div><span class="eyebrow">FAQ</span><h2>Subscription questions</h2></div></div>
+        <details open><summary>How do I pause my subscription?</summary><p>Go to My Subscriptions and tap Pause. Deliveries stop from the next morning, and you are not billed for paused days. Tap Resume whenever you're back.</p></details>
+        <details><summary>When will I be billed?</summary><p>You receive one bill at the start of each month for the deliveries made in the previous month. Pay by UPI, card or auto-debit.</p></details>
+        <details><summary>Can I change the quantity later?</summary><p>Yes. Use Change quantity on any active or paused subscription. The new quantity applies from the next delivery.</p></details>
+        <details><summary>What happens to the glass bottles?</summary><p>Simply leave yesterday's empty bottle at your door. Our delivery partner collects it when dropping off fresh milk.</p></details>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/subscription.js"></script>
+</body>
+</html>

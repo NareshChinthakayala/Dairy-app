@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f6ead2"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f3f7fa"/><stop offset="1" stop-color="#dde7ee"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/><circle cx="70" cy="80" r="60" fill="#fff" opacity=".6"/><circle cx="345" cy="320" r="55" fill="#fff" opacity=".5"/><g fill="#e9d6ad" opacity=".7"><circle cx="320" cy="90" r="6"/><circle cx="345" cy="120" r="4"/><circle cx="300" cy="125" r="3"/></g><ellipse cx="200" cy="346" rx="120" ry="14" fill="#0b3d1f" opacity=".09"/><g transform="translate(200 210) scale(1.08) translate(-200 -210)">
+<polygon points="96,236 206,198 318,232 208,276" fill="#fff" stroke="#e4e8e5" stroke-width="2"/>
+<polygon points="96,236 208,276 208,300 96,258" fill="#dc2626"/>
+<polygon points="208,276 318,232 318,254 208,300" fill="#dc2626" opacity=".8"/>
+<polygon points="128,206 210,178 292,204 210,234" fill="#ffe58a"/>
+<polygon points="128,206 210,234 210,290 128,262" fill="#f8cf4d"/>
+<polygon points="210,234 292,204 292,260 210,290" fill="#e9b62c"/>
+<path d="M150 212l56 18" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M232 166c10 6 12 16 6 24" stroke="#9ca3af" stroke-width="4" fill="none" opacity=".0"/></g></svg>

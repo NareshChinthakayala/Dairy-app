@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Management · Admin | Dhenu Fresh</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f3d22">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin" data-page="adminProducts" data-root="../" data-title="Products">
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-backdrop"></div>
+    <div class="admin-content">
+      <header class="admin-topbar" id="admin-topbar"></header>
+      <main class="admin-main" id="main">
+        <section class="stats-grid" id="p-stats"></section>
+        <section class="card">
+          <div class="filter-bar"><div class="input-icon"><i class="fa-solid fa-magnifying-glass"></i><label for="p-search" class="sr-only">Search by product name or ID</label><input id="p-search" type="search" class="form-control" placeholder="Search by product name or ID"></div>
+            <label for="f-cat" class="sr-only">Category</label><select id="f-cat" class="form-control"></select>
+            <label for="f-stock" class="sr-only">Stock</label><select id="f-stock" class="form-control"><option value="">All stock levels</option><option value="in">In stock (30+)</option><option value="low">Low stock (≤30)</option><option value="out">Out of stock</option></select>
+            <div class="fb-right"><button class="btn btn-light" id="p-export"><i class="fa-solid fa-file-export"></i>Export</button><button class="btn btn-primary" id="add-product"><i class="fa-solid fa-plus"></i>Add product</button></div>
+          </div>
+          <div class="table-wrap"><table class="table"><thead><tr><th>Product</th><th>Category</th><th class="num">Price</th><th>Stock availability</th><th>Rating</th><th class="actions">Actions</th></tr></thead><tbody id="p-rows"></tbody></table></div>
+          <div class="table-foot" id="p-pager"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>
